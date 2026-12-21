@@ -1,0 +1,8 @@
+{
+  "appId": "com.stock.redesigned142",
+  "appName": "STOCK REDESIGNED",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
